@@ -1,5 +1,43 @@
 [
   {
+    "id": "2-7-0",
+    "version": "2.7.0",
+    "title": "Search and app lock",
+    "summary": "Find any record in seconds, keep PennyLog behind your fingerprint, face or a PIN, and see how an account's balance moved over a period.",
+    "releasedAt": "2026-12-25T00:00:00Z",
+    "published": true,
+    "sections": [
+      {
+        "title": "Search",
+        "items": [
+          "Find records from any date by note, category, account, person or amount",
+          "Type more than one word to narrow it down: \"swiggy hdfc\" finds Swiggy orders paid from HDFC",
+          "Matching words are highlighted, and you can show only expenses, income or transfers"
+        ]
+      },
+      {
+        "title": "App lock",
+        "items": [
+          "Open PennyLog with your fingerprint or face, with your phone's own lock or a separate PennyLog PIN as the other way in",
+          "It locks when the app starts and after a minute away, and what you were doing is still there when you unlock",
+          "Off until you turn it on in Preferences"
+        ]
+      },
+      {
+        "title": "Statistics",
+        "items": [
+          "Tap an account to see its balance at the start and end of the period, with the income, expenses and transfers in between"
+        ]
+      },
+      {
+        "title": "Dashboard",
+        "items": [
+          "Fixed: picking many filters no longer pushes your records off the screen"
+        ]
+      }
+    ]
+  },
+  {
     "id": "2-6-0",
     "version": "2.6.0",
     "title": "Split by person, a calculator keypad and smarter card reminders",

@@ -73,7 +73,8 @@ calculator keypad, card reminders that follow what is paid, the archived-account
 fix, update notifications that open Google Play), added on 18 Nov 2026: `latestVersion` is 2.6.0, and the app
 shows it once Play offers code 23. All its `releases` entries store `versionCode` as integers; the app
 also reads strings. On the website, 2.5.0 (dated 1 Nov 2026) and 2.6.0
-(dated 18 Nov 2026, the day it was uploaded to Google Play) are published. Use the version code Play
+(dated 18 Nov 2026, the day it was uploaded to Google Play) are published. 2.7.0 (version code 24,
+dated 25 Dec 2026) is published too. Use the version code Play
 Console shows for the build: 2.0.0 shipped as 17, so a 2.1.0 entry with a lower code (it once read 14) is never
 shown in the app.
 

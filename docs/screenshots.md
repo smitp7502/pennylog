@@ -79,7 +79,8 @@ intro.
 Every claim on the site is about a released version. Recurring records, people tags and sub-groups shipped with
 schema v12–v14; credit card bills, account groups, import and the Notifications screen with 2.5.0 (schema v15–v16);
 "Split between", the new card reminder schedule, the calculator keypad and notification statistics with 2.6.0
-(schema v17, on Google Play from 18 Nov 2026).
+(schema v17, on Google Play from 18 Nov 2026); search, app lock and an account's start and end balance with 2.7.0
+(on Google Play from 25 Dec 2026).
 
 When the app gains a feature before it reaches Google Play, keep the site's claims about it on a branch and merge
 it once that version is live, as was done with `app-v17-sync` for 2.6.0.
