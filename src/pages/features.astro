@@ -40,11 +40,13 @@ const groups: Group[] = [
     lead: 'The amount is always the biggest thing on the screen.',
     items: [
       { icon: 'home', tile: 'bg-brand-soft text-brand', title: 'Monthly dashboard', body: 'Balance, income and expense for the month, with every record grouped by day underneath.' },
+      { icon: 'search', tile: 'bg-cat-orange/16 text-cat-orange', title: 'Search every record', body: 'Find a record from any date by its note, category, account, person or amount. What matched is highlighted.' },
+      { icon: 'filter', tile: 'bg-cat-pink/16 text-cat-pink', title: 'Filter by person, category or account', body: 'Narrow the dashboard and the statistics to just what you want to look at.' },
       { icon: 'eyeOff', title: 'Hide your balance', body: 'One tap masks the balance, income and expense totals when someone is looking over your shoulder.' },
       { icon: 'pie', tile: 'bg-cat-sky/16 text-cat-sky', title: 'Spending by category', body: 'See which categories take the biggest share, for expense or income.' },
       { icon: 'calendar', tile: 'bg-expense-soft text-expense', title: 'Daily spending calendar', body: 'A month laid out day by day, with the heavy days standing out and a daily average on top.' },
       { icon: 'stats', title: 'Longer periods', body: 'Switch the trend to three months, six months or a full year to see the bigger pattern.' },
-      { icon: 'wallet', title: 'Stats per account', body: 'Check how much moved through each account without scrolling the whole list.' },
+      { icon: 'wallet', title: 'Stats per account', body: 'See what came in and went out of each account. Tap one for its balance at the start and end of the period.' },
     ],
   },
   {
@@ -100,6 +102,7 @@ const groups: Group[] = [
     link: { href: '/privacy', label: 'Read the privacy policy' },
     items: [
       { icon: 'phone', tile: 'bg-brand-soft text-brand', title: 'Offline first', body: 'Records are saved on the device. No signal, no problem.' },
+      { icon: 'lock', tile: 'bg-cat-violet/16 text-cat-violet', title: 'App lock', body: 'Open the app with your fingerprint or face, your phone’s lock or a separate PennyLog PIN. Off until you turn it on.' },
       { icon: 'cloud', tile: 'bg-transfer-soft text-transfer', title: 'Google Drive backup and restore', body: 'Back up now or on a schedule, and bring everything back on a new phone.' },
       { icon: 'file', tile: 'bg-cat-orange/16 text-cat-orange', title: 'PDF and Excel export', body: 'Export any period as a PDF report you can save or send, or as an Excel sheet for your own formulas.' },
       { icon: 'import', tile: 'bg-brand-soft text-brand', title: 'Import from another app', body: 'Bring in records from an Excel or CSV file, from another money app or a bank statement. You check the columns and every record first, and repeats are skipped.' },
@@ -114,7 +117,7 @@ const groups: Group[] = [
 <Base
   title="Expense Tracker Features & Budget Planner"
   crumb="Features"
-  description="Everything in the PennyLog expense tracker: accounts, credit card bills, budgets that warn early, spending stats, recurring records, split expenses with UPI QR, import, and Google Drive backup."
+  description="Everything in the PennyLog expense tracker: accounts, credit card bills, budgets that warn early, spending stats, search, recurring records, split expenses with UPI QR, app lock and Google Drive backup."
 >
   <PageHero eyebrow="Features" lead="An expense tracker, budget planner and bill splitter in one app, quick to open and quick to close. Here is everything inside, grouped by what you are trying to do.">
     Everything PennyLog does, <span class="text-brand">nothing it doesn’t.</span>

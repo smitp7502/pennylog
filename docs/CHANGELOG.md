@@ -2,6 +2,19 @@
 
 Behaviour changes to the site, newest first. Each entry names the docs it touched.
 
+## 2026-12-25
+
+Synced with the app's 2.7.0 changes. Kept on the `app-2.7.0-sync` branch until 2.7.0 was live on Google Play
+the same day, then merged.
+
+- **Release note for 2.7.0** in `data/releases.json`, published on `/whats-new`. → [releases.md](releases.md)
+- **Search and app lock on the site:** two new cards on `/features`, plus one for
+  filters, which the page never listed (new `search`, `lock` and `filter` icons), three new
+  FAQ answers (finding an old record, locking the app, a forgotten PIN) and two entries in the JSON-LD
+  `featureList`. "Stats per account" now mentions the balance at the start and end of the period.
+- **Privacy policy:** says what app lock stores and that the app never gets your fingerprint, face or phone PIN, and
+  lists the fingerprint and face permission. → [privacy-policy.md](privacy-policy.md)
+
 ## 2026-11-18
 
 Synced with the app's 2.6.0 changes (schema v17). Kept on the `app-v17-sync` branch until 2.6.0 was uploaded to

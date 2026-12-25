@@ -78,9 +78,10 @@ const toc = [
           <li><strong>Set-up</strong>: your accounts and account groups, categories, budgets, budget templates and recurring schedules. For a credit card: the bill date, due date, credit limit, minimum-due percentage and how many days before the due date to remind you.</li>
           <li><strong>People</strong>: the names you give people, an optional relation (family, friend, work or other) and colour, and any UPI ID you save for them. Your own entry, “Me”, can also hold your real name and your UPI ID. See <a href="#people">People and UPI IDs</a>.</li>
           <li><strong>Split groups</strong>: group names, members, sub-groups, the expenses in each, who paid what and who each expense is split between.</li>
-          <li><strong>Preferences</strong>: currency, theme, reminder time, which kinds of notification are on, and backup schedule.</li>
+          <li><strong>Preferences</strong>: currency, theme, reminder time, which kinds of notification are on, backup schedule, and whether app lock is on.</li>
         </ul>
-        <p>All of this is kept in a database on your phone. PennyLog has no server that receives your records, and we cannot see them.</p>
+        <p><strong>App lock.</strong> If you turn it on, your phone checks your fingerprint, face or screen lock and tells PennyLog only whether it matched; the app never receives or stores your fingerprint, face or phone PIN. If you choose a separate PennyLog PIN, it is stored on your phone only in a scrambled (hashed) form. The PIN and the app lock setting are not in backups.</p>
+        <p>All of this is kept on your phone. PennyLog has no server that receives your records, and we cannot see them.</p>
         <p>When you import records from an Excel or CSV file, the app reads the file you pick on your phone and adds its records to this database. The file is not uploaded anywhere.</p>
       </section>
 
@@ -112,6 +113,7 @@ const toc = [
           <li><strong>Notifications</strong>: to send the daily reminder you set up, reminders for recurring records and credit card bills, budget alerts, and the progress of a backup or export. Each kind can be turned off in the app.</li>
           <li><strong>Alarms and reminders</strong>: so the daily reminder arrives at the exact time you chose.</li>
           <li><strong>Run at startup</strong>: to set your reminders again after the phone restarts.</li>
+          <li><strong>Fingerprint and face unlock</strong>: to open the app with them, only if you turn on app lock.</li>
           <li><strong>Vibration</strong>: for notification alerts.</li>
           <li><strong>Internet</strong>: for Google Drive backup and restore, analytics and crash reports.</li>
           <li><strong>Storage</strong> (Android 12 and older only): to save exported reports and shared images to your phone.</li>
