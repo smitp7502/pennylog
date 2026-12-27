@@ -78,9 +78,12 @@ const toc = [
           <li><strong>Set-up</strong>: your accounts and account groups, categories, budgets, budget templates and recurring schedules. For a credit card: the bill date, due date, credit limit, minimum-due percentage and how many days before the due date to remind you.</li>
           <li><strong>People</strong>: the names you give people, an optional relation (family, friend, work or other) and colour, and any UPI ID you save for them. Your own entry, “Me”, can also hold your real name and your UPI ID. See <a href="#people">People and UPI IDs</a>.</li>
           <li><strong>Split groups</strong>: group names, members, sub-groups, the expenses in each, who paid what and who each expense is split between.</li>
+          <li><strong>Savings goals</strong>: the name, amount and date of each goal, and the money you set aside for it.</li>
+          <li><strong>Lend and borrow</strong>: who you lent to or borrowed from, the amount, dates, your note and what was paid back.</li>
           <li><strong>Preferences</strong>: currency, theme, reminder time, which kinds of notification are on, backup schedule, and whether app lock is on.</li>
         </ul>
         <p><strong>App lock.</strong> If you turn it on, your phone checks your fingerprint, face or screen lock and tells PennyLog only whether it matched; the app never receives or stores your fingerprint, face or phone PIN. If you choose a separate PennyLog PIN, it is stored on your phone only in a scrambled (hashed) form. The PIN and the app lock setting are not in backups.</p>
+        <p><strong>Home screen widgets.</strong> A widget you add shows amounts and recent records on your home screen, where anyone who can see your phone can read them. With app lock on, widgets hide them.</p>
         <p>All of this is kept on your phone. PennyLog has no server that receives your records, and we cannot see them.</p>
         <p>When you import records from an Excel or CSV file, the app reads the file you pick on your phone and adds its records to this database. The file is not uploaded anywhere.</p>
       </section>
@@ -110,7 +113,7 @@ const toc = [
       <section id="permissions">
         <h2>Permissions</h2>
         <ul>
-          <li><strong>Notifications</strong>: to send the daily reminder you set up, reminders for recurring records and credit card bills, budget alerts, and the progress of a backup or export. Each kind can be turned off in the app.</li>
+          <li><strong>Notifications</strong>: to send the daily reminder you set up, reminders for recurring records, credit card bills and money lent or borrowed, budget alerts, the monthly summary, and the progress of a backup or export. Each kind can be turned off in the app.</li>
           <li><strong>Alarms and reminders</strong>: so the daily reminder arrives at the exact time you chose.</li>
           <li><strong>Run at startup</strong>: to set your reminders again after the phone restarts.</li>
           <li><strong>Fingerprint and face unlock</strong>: to open the app with them, only if you turn on app lock.</li>
@@ -130,7 +133,7 @@ const toc = [
           <li><strong>A UPI ID cannot take money.</strong> It lets people send money to it. Every UPI payment needs the payer’s UPI PIN in their own UPI app, and PennyLog never asks for a PIN, bank details or card numbers.</li>
           <li><strong>Your real name.</strong> Your own expenses say “Me”. When you first add yourself to a split group, the app asks for your real name, because your friends read the group’s summaries and payment messages. It is stored on your phone and appears only in what you share from split groups.</li>
           <li><strong>Where they appear outside the app.</strong> Only in what you choose to share (see below), in your backup file, and in an Excel export, which has a column for the person a record is tagged with.</li>
-          <li><strong>Removing a person</strong> deletes their entry and UPI ID and untags their records. Their name stays in any split group they were part of, so that group’s totals still add up.</li>
+          <li><strong>Removing a person</strong> deletes their entry and UPI ID and untags their records. Their name stays in any split group they were part of, and on any money you lent them or borrowed from them, so those totals still add up.</li>
         </ul>
       </section>
 
@@ -142,6 +145,7 @@ const toc = [
           <li><strong>Images</strong>: the same summary and, for anyone with a saved UPI ID, a UPI QR code. A QR code holds that person’s UPI ID, name and, for a single payment, the amount.</li>
           <li><strong>Payment links</strong> open this website’s <a href="#site">pay page</a>. The link itself contains the UPI ID, the name and the amount, so anyone who has the link can read them.</li>
         </ul>
+        <p>A reminder you send from Lend &amp; borrow works the same way. It contains the amount left, your note about what it was for, the due date and, if you saved your UPI ID, that UPI ID and a payment link with your name and the amount.</p>
         <p>After you send it, the app you sent it through and the people who receive it hold that copy. PennyLog cannot recall or change it.</p>
         <p>PennyLog does not move money and never sees a payment. Your friends pay in their own UPI app, by scanning a QR or by pasting the UPI ID. The app does not know whether anyone has paid; you mark a group settled yourself. UPI’s own rules apply to these payments: UPI apps do not let a link start a payment to a person, and a QR scanned from a photo or screenshot works only up to ₹2,000.</p>
       </section>

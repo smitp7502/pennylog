@@ -80,7 +80,8 @@ Every claim on the site is about a released version. Recurring records, people t
 schema v12–v14; credit card bills, account groups, import and the Notifications screen with 2.5.0 (schema v15–v16);
 "Split between", the new card reminder schedule, the calculator keypad and notification statistics with 2.6.0
 (schema v17, on Google Play from 18 Nov 2026); search, app lock and an account's start and end balance with 2.7.0
-(on Google Play from 25 Dec 2026).
+(on Google Play from 25 Dec 2026); widgets, savings goals, lend and borrow and the monthly summary with 2.8.0
+(schema v18-v19, on Google Play from 27 Dec 2026). None of the 2.8.0 screens has a capture yet.
 
 When the app gains a feature before it reaches Google Play, keep the site's claims about it on a branch and merge
 it once that version is live, as was done with `app-v17-sync` for 2.6.0.

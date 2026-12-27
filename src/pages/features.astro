@@ -29,7 +29,9 @@ const groups: Group[] = [
       { icon: 'shapes', tile: 'bg-cat-orange/16 text-cat-orange', title: 'Your own categories', body: 'Start with the built-in set, then add, rename and recolour categories for income and expense.' },
       { icon: 'repeat', tile: 'bg-cat-violet/16 text-cat-violet', title: 'Recurring records', body: 'Rent, salary and subscriptions repeat on the schedule you set. What is due today shows on the dashboard.' },
       { icon: 'tag', tile: 'bg-cat-pink/16 text-cat-pink', title: 'People tags', body: 'Mark who a record was for — Mom, your brother, a friend — and filter by person later.' },
-      { icon: 'bell', tile: 'bg-warning-soft text-warning', title: 'Reminders you choose', body: 'A daily nudge at the time you pick, plus reminders for recurring records and card bills. Turn each kind on or off in one place.' },
+      { icon: 'bell', tile: 'bg-warning-soft text-warning', title: 'Reminders you choose', body: 'A daily nudge at the time you pick, plus reminders for recurring records, card bills and money lent or borrowed. Turn each kind on or off in one place.' },
+      { icon: 'widgets', tile: 'bg-cat-sky/16 text-cat-sky', title: 'Home screen widgets', body: 'Five widgets to add a record or see today’s spending, your budget, the month and your latest records without opening the app.' },
+      { icon: 'plus', tile: 'bg-brand-soft text-brand', title: 'App icon shortcuts', body: 'Long-press the PennyLog icon to add an expense, income or transfer, or to search.' },
     ],
   },
   {
@@ -60,6 +62,8 @@ const groups: Group[] = [
       { icon: 'warn', tile: 'bg-warning-soft text-warning', title: 'Warnings in plain words', body: '“Almost used”, “Limit reached”, “Over budget” — the status is written out, not just coloured.' },
       { icon: 'copy', title: 'Budget templates', body: 'Save a month’s limits as a template and apply it to the next month in one tap.' },
       { icon: 'clock', title: 'Past budgets', body: 'Look back at earlier months to see whether you stayed inside the plan.' },
+      { icon: 'flag', tile: 'bg-cat-yellow/16 text-cat-yellow', title: 'Savings goals', body: 'Set an amount, and a date if you have one, and set money aside for it. The money stays in your account, so balances don’t change.' },
+      { icon: 'stats', tile: 'bg-cat-sky/16 text-cat-sky', title: 'Monthly summary', body: 'On the 1st, see how last month went: what you spent against the month before, where it went and how your budgets did.' },
     ],
   },
   {
@@ -91,6 +95,8 @@ const groups: Group[] = [
       { icon: 'share', tile: 'bg-cat-orange/16 text-cat-orange', title: 'Shareable summary', body: 'Send one clean image of the split to the group chat. Friends do not need the app to read it.' },
       { icon: 'qr', title: 'UPI QR for each payment', appOnly: true, body: 'Show or share a QR with the amount filled in. The payment itself happens in your friend’s UPI app.' },
       { icon: 'checkCircle', title: 'Mark a group settled', body: 'Close a group when everyone has paid, and reopen it if something was missed.' },
+      { icon: 'coins', tile: 'bg-cat-yellow/16 text-cat-yellow', title: 'Lend and borrow', body: 'Note who owes you and whom you owe, with a due date if you like, and record what is paid back in full or in parts.' },
+      { icon: 'bell', tile: 'bg-warning-soft text-warning', title: 'A polite nudge', body: 'Send a reminder with the amount and your UPI ID. You are reminded too, on the due date and three days later.' },
     ],
   },
   {
@@ -117,7 +123,7 @@ const groups: Group[] = [
 <Base
   title="Expense Tracker Features & Budget Planner"
   crumb="Features"
-  description="Everything in the PennyLog expense tracker: accounts, credit card bills, budgets that warn early, spending stats, search, recurring records, split expenses with UPI QR, app lock and Google Drive backup."
+  description="Everything in the PennyLog expense tracker: accounts, card bills, budgets, savings goals, spending stats, home screen widgets, split expenses with UPI QR, lending, app lock and Drive backup."
 >
   <PageHero eyebrow="Features" lead="An expense tracker, budget planner and bill splitter in one app, quick to open and quick to close. Here is everything inside, grouped by what you are trying to do.">
     Everything PennyLog does, <span class="text-brand">nothing it doesn’t.</span>

@@ -1,5 +1,54 @@
 [
   {
+    "id": "2-8-0",
+    "version": "2.8.0",
+    "title": "Widgets, savings goals and lending",
+    "summary": "See your money from the home screen, save towards something, keep track of who owes whom, and get a summary of every month.",
+    "releasedAt": "2026-12-27T00:00:00Z",
+    "published": true,
+    "sections": [
+      {
+        "title": "Home screen widgets",
+        "items": [
+          "Five widgets: Quick add, Today, Budget, This month and Recent records",
+          "Add them from Preferences, under Home screen widgets",
+          "With app lock on, they hide your amounts",
+          "Long-press the app icon to add an expense, income or transfer, or to search"
+        ]
+      },
+      {
+        "title": "Savings goals",
+        "items": [
+          "Set an amount to save for, with a date if you have one, and see how close you are",
+          "Set money aside from any account that holds money: it stays in the account, so your balances don't change",
+          "With a date, see how much to set aside each month"
+        ]
+      },
+      {
+        "title": "Lend & borrow",
+        "items": [
+          "Note who owes you and whom you owe, and record what is paid back, in full or in parts",
+          "Add a due date to be reminded that day and three days later",
+          "Send a friendly reminder that can include your UPI ID"
+        ]
+      },
+      {
+        "title": "Monthly summary",
+        "items": [
+          "See what you spent compared with the month before, where it went, your biggest expense and how your budgets did",
+          "A notification on the 1st tells you how the last month went, and a dashboard card offers the summary for the first week"
+        ]
+      },
+      {
+        "title": "Fixes",
+        "items": [
+          "Fixed: after \"Delete all data\", deleting a category that had records could stop the dashboard from showing them",
+          "Reminders now update even while another screen is open"
+        ]
+      }
+    ]
+  },
+  {
     "id": "2-7-0",
     "version": "2.7.0",
     "title": "Search and app lock",
