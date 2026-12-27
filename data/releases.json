@@ -5,7 +5,7 @@
     "title": "Widgets, savings goals and lending",
     "summary": "See your money from the home screen, save towards something, keep track of who owes whom, and get a summary of every month.",
     "releasedAt": "2026-12-27T00:00:00Z",
-    "published": false,
+    "published": true,
     "sections": [
       {
         "title": "Home screen widgets",

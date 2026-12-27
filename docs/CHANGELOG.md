@@ -4,10 +4,10 @@ Behaviour changes to the site, newest first. Each entry names the docs it touche
 
 ## 2026-12-27
 
-Synced with the app's 2.8.0 changes (schema v18-v19). Kept on the `app-2.8.0-sync` branch until 2.8.0 is live on
-Google Play.
+Synced with the app's 2.8.0 changes (schema v18-v19). Kept on the `app-2.8.0-sync` branch until 2.8.0 was live on
+Google Play, then merged.
 
-- **Release note for 2.8.0** in `data/releases.json`, a draft (`published: false`) for now. → [releases.md](releases.md)
+- **Release note for 2.8.0** in `data/releases.json`, published on `/whats-new`. → [releases.md](releases.md)
 - **New features on the site:** `/features` gains cards for home screen widgets, app icon shortcuts, savings goals, the
   monthly summary, lend and borrow, and its reminders (new `widgets`, `flag` and `coins` icons); four new FAQ answers
   (widgets, monthly summary, savings goals, money lent); four entries in the JSON-LD `featureList`.
