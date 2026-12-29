@@ -17,7 +17,7 @@ npm run preview   # serve dist/ (also on the local network)
 | Route       | File                     | Notes                                              |
 | ----------- | ------------------------ | -------------------------------------------------- |
 | `/`         | `src/pages/index.astro`  | Hero with app mockup, three habits, split teaser   |
-| `/features` | `src/pages/features.astro` | Full feature list in five groups                 |
+| `/features` | `src/pages/features.astro` | Full feature list in six groups                  |
 | `/split`    | `src/pages/split.astro`  | Working split calculator + hike story explaining the app's sub-groups ([docs](docs/split-calculator.md)) |
 | `/faq`      | `src/pages/faq.astro`    | Animated `<details>` questions                     |
 | `/privacy`  | `src/pages/privacy.astro` | Privacy policy, written from what the app actually does |

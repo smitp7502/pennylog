@@ -11,7 +11,7 @@ type Group = {
   title: string;
   lead: string;
   link?: { href: string; label: string; button?: boolean };
-  shot: { screen: string; alt: string };
+  shots: { screen: string; alt: string }[]; // one phone, or two side by side
   accent: string; // CSS colour token for the stage glow
   items: Feature[];
 };
@@ -20,7 +20,10 @@ const groups: Group[] = [
   {
     n: '01 · Track',
     accent: 'var(--brand)',
-    shot: { screen: 'add-record', alt: 'Add record screen: an expense of ₹1,240 from HDFC Bank for Groceries' },
+    shots: [
+      { screen: 'add-record', alt: 'Add record screen: an expense of ₹1,240 from HDFC Bank for Groceries' },
+      { screen: 'widgets', alt: 'Home screen widgets page: Quick add and Today widgets with an Add button each' },
+    ],
     title: 'Log money in and out.',
     lead: 'Built for the thirty seconds after you pay for something.',
     items: [
@@ -37,7 +40,10 @@ const groups: Group[] = [
   {
     n: '02 · Understand',
     accent: 'var(--cat-sky)',
-    shot: { screen: 'statistics', alt: 'Statistics screen: October spending by category in a donut chart' },
+    shots: [
+      { screen: 'statistics', alt: 'Statistics screen: October spending by category in a donut chart' },
+      { screen: 'monthly-summary', alt: 'Monthly summary for October: ₹31,488 spent, ₹1,525 less than September, and ₹13,512 kept' },
+    ],
     title: 'See where it went.',
     lead: 'The amount is always the biggest thing on the screen.',
     items: [
@@ -54,7 +60,10 @@ const groups: Group[] = [
   {
     n: '03 · Plan',
     accent: 'var(--warning)',
-    shot: { screen: 'budgets', alt: 'Budget screen: ₹5,500 left of ₹21,500 with a progress bar per category' },
+    shots: [
+      { screen: 'budgets', alt: 'Budget screen: ₹5,500 left of ₹21,500 with a progress bar per category' },
+      { screen: 'savings-goals', alt: 'Savings goals: ₹72,500 set aside for a Goa trip, new headphones and an emergency fund' },
+    ],
     title: 'Set limits that hold.',
     lead: 'A budget only helps if it warns you before the money is gone.',
     items: [
@@ -69,7 +78,9 @@ const groups: Group[] = [
   {
     n: '04 · Pay on time',
     accent: 'var(--expense)',
-    shot: { screen: 'card-bill', alt: 'Credit card bill: ₹10,735 to pay, due 18 Nov in 17 days, with the next bill, total owed, minimum due and available limit' },
+    shots: [
+      { screen: 'card-bill', alt: 'Credit card bill: ₹10,735 to pay, due 18 Nov in 17 days, with the next bill, total owed, minimum due and available limit' },
+    ],
     title: 'Credit card bills, worked out.',
     lead: 'Tell PennyLog the bill date and due date. It shows what you owe now and what goes on the next bill.',
     items: [
@@ -84,7 +95,10 @@ const groups: Group[] = [
   {
     n: '05 · Share',
     accent: 'var(--cat-violet)',
-    shot: { screen: 'who-pays-whom', alt: 'Who pays whom for the Goa Trip: three payments settle everyone' },
+    shots: [
+      { screen: 'who-pays-whom', alt: 'Who pays whom for the Goa Trip: three payments settle everyone' },
+      { screen: 'lend-borrow', alt: 'Lend and borrow: ₹5,450 to get from Rahul, Neha and Priya, and ₹2,000 owed to Arjun' },
+    ],
     title: 'Split with friends.',
     lead: 'For trips, dinners and flat expenses. Everyone sees the same numbers.',
     link: { href: '/split', label: 'Try it in your browser', button: true },
@@ -102,7 +116,10 @@ const groups: Group[] = [
   {
     n: '06 · Keep',
     accent: 'var(--transfer)',
-    shot: { screen: 'backup', alt: 'Backup and restore screen connected to Google Drive' },
+    shots: [
+      { screen: 'backup', alt: 'Backup and restore screen connected to Google Drive' },
+      { screen: 'app-lock', alt: 'App lock: PennyLog asks for a 4-digit PIN, or a fingerprint or face, before it opens' },
+    ],
     title: 'Your data, your phone.',
     lead: 'PennyLog works offline first. A backup goes to your own Google Drive only if you turn it on.',
     link: { href: '/privacy', label: 'Read the privacy policy' },
@@ -159,7 +176,8 @@ const groups: Group[] = [
               gi % 2 === 0 ? 'lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]' : 'lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)]',
             ]}
           >
-            <!-- Stage: the top of the real screen, rising out of a tinted panel -->
+            <!-- Stage: the top of one or two real screens, rising out of a tinted panel. A pair is centred when the
+                 stage is taller than the phones and cut off at the bottom when it isn't. -->
             <div
               class:list={[
                 'stage relative h-[clamp(300px,90vw,360px)] overflow-hidden rounded-sheet border border-line lg:h-auto lg:min-h-[420px]',
@@ -168,9 +186,21 @@ const groups: Group[] = [
               style={`--accent:${g.accent}`}
               data-reveal="scale"
             >
-              <div class="phone-rise absolute top-8 left-1/2 w-[min(64%,240px)] -translate-x-1/2 lg:top-10 lg:w-[min(60%,270px)]">
-                <PhoneShot screen={g.shot.screen} alt={g.shot.alt} sizes="(min-width: 1024px) 270px, 240px" />
-              </div>
+              {g.shots.length === 1 ? (
+                <div class="phone-rise absolute top-8 left-1/2 w-[min(64%,240px)] -translate-x-1/2 lg:top-10 lg:w-[min(60%,270px)]">
+                  <PhoneShot screen={g.shots[0].screen} alt={g.shots[0].alt} sizes="(min-width: 1024px) 270px, 240px" />
+                </div>
+              ) : (
+                <div class="absolute inset-x-0 top-8 flex flex-col lg:inset-y-10 lg:justify-center-safe">
+                  <div class="phone-rise flex items-start justify-center gap-[4%]">
+                    {g.shots.map((s, si) => (
+                      <div class:list={['w-[min(43%,240px)]', si === 1 && 'mt-10 lg:mt-16']}>
+                        <PhoneShot screen={s.screen} alt={s.alt} sizes="(min-width: 640px) 240px, 40vw" />
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              )}
               <div aria-hidden="true" class="stage-fade pointer-events-none absolute inset-x-0 bottom-0 h-28"></div>
             </div>
 

@@ -67,7 +67,7 @@ Other theme values:
 | `HikeStory` | See [hike-story.md](hike-story.md) |
 | `BootScreen` | First-load intro (coin, wordmark, log line); see [motion.md](motion.md#loading-intro) |
 | `PhoneShot` | A real app capture in a phone frame; shows the dark capture in the dark theme when one exists; responsive WebP. See [screenshots.md](screenshots.md) |
-| `AppGallery` | Home "A look inside": scroll-snap row of nine captures with captions, plus prev/next buttons from `md` up |
+| `AppGallery` | Home "A look inside": scroll-snap row of eighteen captures with captions, plus prev/next buttons from `md` up |
 | `RecordTypeDemo` | Working Expense / Income / Transfer switcher on the home page; see [home-page.md](home-page.md) |
 
 Google's brand rules prefer their official badge artwork to a recreation. Swap `PlayButton` for the official image
@@ -107,8 +107,9 @@ Anything that scrolls to an element must allow for the sticky header: use `scrol
   up.
 - **Features sections** follow one pattern:
   - a full-width heading row (number, title, lead, optional link);
-  - then a **stage**, a tinted panel showing the top ~60% of a real screen rising out of it with a fade, beside a
-    2-column card grid;
+  - then a **stage**, a tinted panel showing one or two real screens (`shots` in `features.astro`), beside a 2-column
+    card grid. They fade out at the bottom when the panel is shorter than the phone; a pair is centred when it's
+    taller;
   - from `lg` up the stage and the cards are the same height and the stage swaps sides each section; below `lg`
     the stage is a fixed ~300–360px tall above the cards.
   - Each section's stage glow uses its own accent (`accent` in `features.astro`).

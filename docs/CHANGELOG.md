@@ -2,6 +2,14 @@
 
 Behaviour changes to the site, newest first. Each entry names the docs it touched.
 
+## 2026-12-29
+
+- **Screenshots of the 2.7.0 and 2.8.0 features,** in light and dark: home screen widgets, savings goals, lend and
+  borrow, monthly summary and app lock, all added to the home gallery. The add-record and dashboard captures are retaken
+  because both screens changed. → [screenshots.md](screenshots.md), [home-page.md](home-page.md)
+- **Two phones per section on `/features`,** except card bills: a section's `shot` is now a `shots` list.
+  → [design-system.md](design-system.md)
+
 ## 2026-12-27
 
 Synced with the app's 2.8.0 changes (schema v18-v19). Kept on the `app-2.8.0-sync` branch until 2.8.0 was live on
